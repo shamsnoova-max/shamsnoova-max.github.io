@@ -1,6 +1,0 @@
-.loader{display:none}.js .loader{position:fixed;inset:0;z-index:20;display:grid;place-content:center;gap:16px;text-align:center;background:var(--bg);animation:lift .6s 1s cubic-bezier(.7,0,.2,1) forwards}
-.loader b{font:italic 400 4rem var(--serif)}.loader i{width:120px;height:1px;background:var(--accent);transform-origin:left;animation:fill .9s both}
-@keyframes fill{from{transform:scaleX(0)}}@keyframes lift{to{transform:translateY(-100%);visibility:hidden}}
-.beam{position:absolute;z-index:-1;inset:0 8% 0 52%;background:repeating-linear-gradient(90deg,transparent 0 7vw,var(--line) 7vw calc(7vw + 1px)),linear-gradient(100deg,transparent 20%,rgba(181,169,154,.2) 50%,transparent 75%);mask-image:linear-gradient(#000 40%,transparent 90%);animation:drift 14s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translateX(-12%)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .loader{display:none}*{animation:none!important;transition:none!important}}
