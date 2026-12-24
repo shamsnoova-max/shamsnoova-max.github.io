@@ -1,0 +1,4 @@
+@media(min-width:1025px) and (min-height:700px){.pinned{height:100vh;overflow:hidden;padding:90px 0 0}.pinned .track{display:flex;width:200%;gap:0}.pinned .project{width:50%}.pinned .frame{aspect-ratio:auto;height:52vh}}
+@media(max-width:768px){.menu{display:inline-flex}.js nav{position:fixed;top:100%;left:0;right:0;height:calc(100svh - 100%);flex-direction:column;justify-content:center;background:var(--bg);display:none;font-size:2rem}.js nav.open{display:flex}.nav:has(.open){background:var(--bg)}
+html:not(.js) .menu{display:none}html:not(.js) nav{gap:10px;font-size:.75rem}html:not(.js) .mark{font-size:.75rem}
+.cols{grid-template-columns:1fr}.info{grid-template-columns:1fr;gap:10px}.pad{padding-block:80px}.skills li{grid-template-columns:40px 1fr}.skills p{grid-column:2}.heroFoot{flex-direction:column;align-items:start}.beam{left:25%}}
